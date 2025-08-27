@@ -1,0 +1,40 @@
+/* Write your code here. */
+.win-or-lose-container {
+  background-color: #ffffff33;
+  border: 2px solid #ffffff33;
+  padding: 10px;
+  border-radius: 16px;
+  text-align: center;
+}
+.win-or-lose-image {
+  height: 50%;
+  width: 40%;
+}
+.status {
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: bold;
+  font-family: Roboto;
+}
+.score-text {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+  font-family: Roboto;
+  margin-top: -10px;
+}
+.win-or-lose-score {
+  color: #6a59ff;
+  font-size: 32px;
+  font-weight: bold;
+  font-family: Roboto;
+  margin-top: -14px;
+}
+.play-again-button {
+  background-color: #ffce27;
+  border-radius: 16px;
+  border-width: 0px;
+  padding: 10px;
+  color: #000000;
+  font-size: 22px;
+}

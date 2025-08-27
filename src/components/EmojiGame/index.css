@@ -1,0 +1,30 @@
+/* Write your code here. */
+.emoji-game-container {
+  background-image: linear-gradient(to right, #9796f0, #fbc7d4);
+  padding: 30px;
+}
+@media (min-width: 768px) {
+  .emoji-game-container {
+    padding: 50px;
+  }
+}
+.list-container {
+  margin: 0px;
+  padding: 0px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+}
+.game-heading {
+  font-weight: bold;
+  font-family: 'Rubik', sans-serif;
+  font-size: 22px;
+  text-align: center;
+  color: #302c57;
+}
+@media (min-width: 768px) {
+  .game-heading {
+    font-size: 36px;
+  }
+}
